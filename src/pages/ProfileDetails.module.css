@@ -1,0 +1,74 @@
+.container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container > a {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.container > a:hover {
+    color: #764ba2;
+}
+
+.details {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.details > div {
+    flex: 1;
+}
+
+.details h1 {
+    color: #333;
+    margin: 0 0 1rem 0;
+    font-size: 2rem;
+}
+
+.details p {
+    margin: 0.75rem 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.details b {
+    color: #333;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+
+    .details {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .photo {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}

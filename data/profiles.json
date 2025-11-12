@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "name": "Pranav Suryawanshi",
+    "description": "Frontend Developer passionate about maps & data.",
+    "photo": "https://media.istockphoto.com/id/1391718981/photo/portrait-of-a-confident-young-businessman-standing-with-his-arms-crossed-in-an-office.jpg?s=612x612&w=0&k=20&c=eF_0QCtw-Y8Q2c4_xQe6KTkcSPiGCT6qBf6nuavE2Dg=",
+    "latitude": 20.5937,
+    "longitude": 78.9629,
+    "address": "Mumbai, Maharashtra, India",
+    "contact": "pranav@e36gmail.com",
+    "interests": [
+      "Web Development",
+      "Maps",
+      "Data Visualization",
+      "React"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Saksham Bhore",
+    "description": "UI/UX designer who loves React.",
+    "photo": "https://drive.google.com/file/d/1JIy2Qh1HLAHOKtspzX7V2uMYTcetRMTc/view",
+    "latitude": 20.5937,
+    "longitude": 78.9629,
+    "address": "New Delhi, India",
+    "contact": "saksham@89gmail.com",
+    "interests": [
+      "UI/UX Design",
+      "React",
+      "Figma",
+      "User Research"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Pratik Maske",
+    "description": "Python Developer",
+    "address": "Kathmandu,Nepal",
+    "contact": "9809878674",
+    "photo": "https://i.pravatar.cc/150?u=Pratik Maske",
+    "latitude": 20.5937,
+    "longitude": 78.9629,
+    "interests": [
+      "Data Science",
+      "AI",
+      "ML"
+    ]
+  }
+]

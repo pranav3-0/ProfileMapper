@@ -1,0 +1,14 @@
+.mapContainer {
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.error {
+    padding: 16px;
+    background-color: #fee;
+    border: 1px solid #fcc;
+    border-radius: 8px;
+    color: #c33;
+    margin-top: 10px;
+}

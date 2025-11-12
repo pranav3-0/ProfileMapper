@@ -1,0 +1,25 @@
+{
+    "profiles": [{
+            "id": 1,
+            "name": "Pranav Suryawanshi",
+            "photo": "https://i.pravatar.cc/150?img=3",
+            "description": "Frontend Developer passionate about UI/UX.",
+            "address": "Pune, Maharashtra, India",
+            "latitude": 18.5204,
+            "longitude": 73.8567,
+            "contact": "pranav@example.com",
+            "interests": ["Web Development", "UI Design", "Travel"]
+        },
+        {
+            "id": 2,
+            "name": "Aisha Khan",
+            "photo": "https://i.pravatar.cc/150?img=5",
+            "description": "Product Manager who loves data.",
+            "address": "Mumbai, Maharashtra, India",
+            "latitude": 19.076,
+            "longitude": 72.8777,
+            "contact": "aisha@example.com",
+            "interests": ["Product", "Analytics"]
+        }
+    ]
+}
